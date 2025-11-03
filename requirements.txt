@@ -1,0 +1,26 @@
+# --- Backend ---
+fastapi
+uvicorn
+python-multipart
+requests
+pillow
+pytesseract
+pdf2image
+PyMuPDF
+opencv-python
+
+# PDF text extraction (used by RAG corpus loader)
+pdfminer.six
+
+# --- Frontend ---
+streamlit
+pandas
+
+# Vector search / embeddings
+faiss-cpu
+sentence-transformers
+numpy
+scikit-learn
+
+# DOCX ingestion (if you add/keep docx sources)
+docx2txt

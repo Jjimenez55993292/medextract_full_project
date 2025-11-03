@@ -1,0 +1,19 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.venv/
+venv/
+# IDE
+.vscode/
+# OS
+.DS_Store
+# Data/DB
+*.db
+backend/medextract.db
+# Build/cache
+*.log
+*.tmp
+"@ | Out-File -Encoding utf8 .gitignore
