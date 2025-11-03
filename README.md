@@ -1,6 +1,6 @@
 # Medical Portal — Starter
 
-This repo bundles a full **medical text extraction workflow**: OCR a prescription PDF/image, review & correct fields, **save to SQLite**, browse patients/prescriptions, and **ask questions with RAG** over your uploads. It’s organized for **AI + Data Engineering** work—clear ETL boundaries, reproducible environment, and pluggable LLMs.
+This repo bundles a full **medical text extraction workflow**: OCR a prescription PDF/image, review & correct fields, **save to SQLite**, browse patients/prescriptions, and **ask questions with RAG** over your uploads. It’s organized for work—clear ETL boundaries, reproducible environment, and pluggable LLMs.
 
 > Last updated: 2025-11-03
 
