@@ -1,4 +1,3 @@
-@"
 # Python
 __pycache__/
 *.py[cod]
@@ -16,4 +15,3 @@ backend/medextract.db
 # Build/cache
 *.log
 *.tmp
-"@ | Out-File -Encoding utf8 .gitignore
